@@ -4,8 +4,13 @@
   "version": "v1.7.2",
   "commit_sha": "91bc8495a33ebfc504ffc89e5674379ccf23c29c",
   "url": "https://github.com/depot/setup-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/depot/setup-action/v1.7.2/sha256-f51ebbfe2b20645ef86fab27429d2f09151893b8d73767c0843dd5080d354fde.tar.gz",
+    "sha256": "f51ebbfe2b20645ef86fab27429d2f09151893b8d73767c0843dd5080d354fde",
+    "size_bytes": 291135
+  }
 }
